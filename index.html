@@ -82,7 +82,7 @@
             var z = pobierzLiczbe("kilometry");
 
             if (isNaN(x) || isNaN(y) || isNaN(z) || x <= 0 || y <= 0 || z <= 0) {
-                document.getElementById("wynik").innerHTML = "Nie wpisano wszystkich danych";
+                document.getElementById("wynik").innerHTML = "Some data is missing";
                 return;
             }
 
@@ -93,9 +93,9 @@
 </head>
 <body>
     <div id="a1">
-        <h1>Kalkulator paliwa</h1>
+        <h1>Fuel calculator</h1>
         <form>
-            <label for="cena_paliwa">Fuel price:</label>
+            <label for="cena_paliwa">Price:</label>
             <input type="text" inputmode="decimal" id="cena_paliwa">
 
             <label for="spalanie">Consumption (l/100km):</label>
@@ -104,7 +104,7 @@
             <label for="kilometry">Distance (km):</label>
             <input type="text" inputmode="decimal" id="kilometry">
 
-            <input type="button" value="OBLICZ" onclick="funkcja()">
+            <input type="button" value="Calculate!" onclick="funkcja()">
         </form>
         <div id="wynik"></div>
     </div>
